@@ -1,8 +1,8 @@
 {
   "channel": "beta",
-  "notes": "1.1.10-beta — On-device root is here. The in-app Boot Image Patcher turns your stock init_boot into a rooted one (systemless; no PC-side Magisk). Also: app->daemon root auth + grant fixes, systemless PATH su, and the beta egg hunt.\n\n⚠️ EARLY BETA — still finishing; please be careful:\n• Tested on Pixel 7 (panther) only. Other device/build = untested; don't flash unless you can recover.\n• Needs an unlocked bootloader (unlocking wipes data — back up first).\n• Flashing can bootloop — reflash stock init_boot in fastboot to recover; keep stock init_boot.img ready.\n• ONLY flash init_boot. Never flash vbmeta with verification disabled — it can break /data.",
+  "notes": "1.1.11-beta — the in-app updater now stays on the beta channel (no more bounce to the public release). Home shows the active root provider in small letters beside the status, so a device rooted by a different provider (Magisk/KernelSU/APatch) is obvious at a glance. The Riddlebook is back on the Modules tab.\n\n⚠️ EARLY BETA — still finishing; please be careful:\n• Tested on Pixel 7 (panther) only. Other device/build = untested; don't flash unless you can recover.\n• Needs an unlocked bootloader (unlocking wipes data — back up first).\n• Flashing can bootloop — reflash stock init_boot in fastboot to recover; keep stock init_boot.img ready.\n• ONLY flash init_boot. Never flash vbmeta with verification disabled — it can break /data.",
   "page": "https://github.com/biohazard12/sovereign-beta",
-  "url": "https://github.com/biohazard12/sovereign-beta/releases/download/v1.1.10-beta/Sovereign-1.1.10-beta.apk",
-  "versionCode": 40,
-  "versionName": "1.1.10-beta"
+  "url": "https://github.com/biohazard12/sovereign-beta/releases/download/v1.1.11-beta/Sovereign-1.1.11-beta.apk",
+  "versionCode": 41,
+  "versionName": "1.1.11-beta"
 }
